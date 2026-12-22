@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Great Sports Day! – Page 32</title>
+<style>
+:root{--bl:#1f4fff;--or:#ff7a1a;--ye:#ffd23f;--gr:#23b26d;--rd:#e5484d;--bg:#f3f8ff;--ink:#14213d;color-scheme:light;box-sizing:border-box}
+*{box-sizing:inherit}
+html,body{height:100%;margin:0}
+body{background:var(--g,var(--bg));color:var(--ink);transition:background .6s;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;font-size:clamp(16px,2.1vw,26px);display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:calc(8px + env(safe-area-inset-top,0px)) 14px 8px;background:var(--bl);color:#fff}
+header b{font-size:1.1em;margin-right:auto}
+.hb,.tm{border:0;border-radius:12px;padding:6px 12px;font:inherit;font-size:.8em;background:#fff;color:var(--bl);cursor:pointer;font-weight:700}
+.tm.low{background:var(--rd);color:#fff;animation:bl .6s infinite}
+.team{border:3px solid transparent;border-radius:12px;padding:4px 10px;font:inherit;font-size:.75em;font-weight:700;color:#fff;cursor:pointer}
+.team.act{border-color:#fff;box-shadow:0 0 0 3px var(--ye)}
+#prog{height:8px;background:#cfe0ff}#prog i{display:block;height:100%;width:0;background:var(--or);transition:width .4s}
+#stage{flex:1;overflow:auto;padding:18px 4vw 130px;text-align:center}
+h1{font-size:clamp(2rem,6vw,4.2rem);margin:.3em 0;color:var(--bl);line-height:1.05}
+h2{font-size:clamp(1.5rem,3.6vw,2.6rem);margin:.2em 0;color:var(--bl)}h2 small{font-size:.5em;color:var(--or);margin-left:.6em}
+.ins{margin:.2em auto 1em;max-width:60em;font-size:.85em;color:#41506e}
+.card{background:#fff;border-radius:22px;padding:18px 22px;margin:10px auto;max-width:56em;box-shadow:0 6px 0 #d3e2ff}
+.pic{font-size:4.5em;line-height:1.1}.q{font-size:1.15em;font-weight:700;line-height:2}
+.big{font-size:4em;margin:.4em}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:12px}
+.b{border:0;border-radius:16px;padding:.5em 1.1em;font:inherit;font-weight:700;background:var(--bl);color:#fff;cursor:pointer;box-shadow:0 4px 0 #0f2fa0}.b.o{background:var(--or);box-shadow:0 4px 0 #b04f06}.b.g{background:var(--gr);box-shadow:0 4px 0 #11764a}
+.b:active{transform:translateY(3px)}.hid{display:none!important}
+.op{display:block;width:100%;margin:8px 0;padding:.6em 1em;border:3px solid #cfe0ff;border-radius:16px;background:#fff;font:inherit;cursor:pointer;text-align:left}
+.op:hover:not(:disabled){border-color:var(--bl)}.op.ok,.gap.ok,.tk.ok{background:#d9f7e8;border-color:var(--gr)}.op.no,.gap.no{background:#ffe0e1;border-color:var(--rd);animation:sk .3s}
+.gap{font:inherit;width:7.5em;margin:0 6px;border:3px solid #cfe0ff;border-radius:12px;padding:2px 8px;text-align:center}
+.fb{min-height:1.6em;margin-top:8px;font-weight:700;color:var(--gr)}
+.tk{font:inherit;margin:5px;padding:.3em .8em;border-radius:14px;border:3px solid var(--bl);background:#fff;color:var(--bl);cursor:pointer;font-weight:700}.tk.on{background:var(--bl);color:#fff}
+.built{min-height:2.4em;border-bottom:4px dashed var(--or);margin-bottom:10px}.hint{color:#8a97b3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:60em;margin:10px auto}
+.tile{background:#fff;border:3px solid #cfe0ff;border-radius:18px;padding:10px;font:inherit;cursor:pointer}.tile.sel{border-color:var(--or);background:#fff4e8}.tile.ok{background:#d9f7e8;border-color:var(--gr);pointer-events:none}
+.em{font-size:2.2em}
+.chip{display:inline-block;border-radius:14px;padding:.3em .8em;margin:6px;font-weight:800;color:#fff}.s{background:var(--bl)}.o2{background:var(--or)}
+.warn{background:var(--ye);border-radius:16px;padding:.5em 1em;display:inline-block;font-weight:800;margin:10px}
+table{margin:10px auto;border-collapse:separate;border-spacing:8px;font-size:.95em}th{color:#fff;border-radius:12px;padding:.4em 1em}td{background:#fff;border-radius:12px;padding:.4em 1em}
+mark.s,mark.o2{color:#fff;border-radius:8px;padding:0 6px}
+select{font:inherit;font-size:.85em;margin-left:8px;border:3px solid #cfe0ff;border-radius:10px}
+#mas{position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:flex-end;gap:8px;pointer-events:none;z-index:5}
+#face{font-size:3.4em;background:var(--ye);border:5px solid var(--or);border-radius:50%;width:1.35em;height:1.35em;display:grid;place-items:center;transition:transform .2s}
+#face.pop{transform:scale(1.25) rotate(-8deg)}
+#say{background:#fff;border-radius:16px;padding:6px 12px;font-weight:700;font-size:.8em;box-shadow:0 3px 0 #d3e2ff;opacity:0;transition:opacity .2s}#say.on{opacity:1}
+#wm{position:fixed;right:14px;bottom:calc(8px + env(safe-area-inset-bottom,0px));opacity:.28;font-weight:800;font-style:italic;color:var(--bl);pointer-events:none}
+@keyframes sk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}@keyframes bl{50%{opacity:.5}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><b>🏅 A Great Sports Day!</b>
+<span id="teams"></span>
+<button class="tm" id="tm">⏱ 30</button>
+<button class="hb" id="rs">↻</button><button class="hb" id="pv">◀</button><button class="hb" id="nx">▶</button><button class="hb" id="fs">⛶</button></header>
+<div id="prog"><i></i></div>
+<main id="stage"></main>
+<div id="mas"><div id="face">🙂</div><div id="say"></div></div><div id="wm">Sir George</div>
+<script>
+const $=s=>document.querySelector(s),st=$('#stage');
+const n=s=>String(s).toLowerCase().replace(/[?.!,’']/g,'').replace(/\s+/g,' ').trim();
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const T=[['Blue','#1f4fff'],['Orange','#e86a0c'],['Green','#1c9a5c'],['Red','#d63c42']].map(x=>({n:x[0],c:x[1],s:0}));let at=0;
+function drawT(){$('#teams').innerHTML=T.map((t,i)=>`<button class="team${i==at?' act':''}" data-i="${i}" style="background:${t.c}">${t.n} ${t.s}</button>`).join(' ');document.querySelectorAll('.team').forEach(b=>b.onclick=()=>{at=+b.dataset.i;drawT()})}
+const pts=k=>{T[at].s+=k;drawT()};
+const MS={ok:['😄','Great job!','Yes! 🎉','Spot on!'],bad:['😮','Oops! Try again','Think again…','Not quite!'],win:['🥳','Champions!','Amazing!'],idle:['🙂','']};
+let mt;function react(k){const m=MS[k],f=$('#face'),s=$('#say');f.textContent=m[0];s.textContent=m[1+Math.floor(Math.random()*(m.length-1))]||'';s.classList.toggle('on',!!s.textContent);f.classList.add('pop');clearTimeout(mt);mt=setTimeout(()=>{f.classList.remove('pop');f.textContent='🙂';s.classList.remove('on')},1800)}
+/* timer */
+let tl=30,ti=null;const tm=$('#tm');
+tm.onclick=()=>{if(ti){clearInterval(ti);ti=null;tl=30;tm.textContent='⏱ 30';tm.classList.remove('low');return}
+ti=setInterval(()=>{tl--;tm.textContent='⏱ '+tl;if(tl<=5)tm.classList.add('low');if(tl<=0){clearInterval(ti);ti=null;tl=30;react('bad');tm.textContent='⏰ Time’s up!'}},1000)};
+/* quiz engine */
+function quiz(el,title,instr,items){let i=0,sc=0;
+const g=(ok,w=1)=>{if(ok){sc+=w;pts(10*w)}react(ok?'ok':'bad')};
+function show(){
+if(i>=items.length){el.innerHTML=`<h2>${title}</h2><div class="big">🏆 ${sc} / ${items.length}</div><button class="b" id="rp">↻ Repeat</button>`;el.querySelector('#rp').onclick=()=>{i=0;sc=0;show()};if(sc>=items.length-1)react('win');return}
+const it=items[i];let tries=0;
+el.innerHTML=`<h2>${title}<small>${i+1}/${items.length}</small></h2><p class="ins">${instr}</p><div class="card">${it.pic?`<div class="pic">${it.pic}</div>`:''}<div id="qa"></div><div id="fb" class="fb"></div></div><div class="row"><button class="b" id="ck">✔ Check</button><button class="b o" id="sol">💡 Solution</button><button class="b g hid" id="nx2">Next ▶</button></div>`;
+const q=s=>el.querySelector(s),qa=q('#qa'),fb=q('#fb'),ck=q('#ck'),sol=q('#sol'),nx=q('#nx2');
+const fin=()=>{ck.classList.add('hid');sol.classList.add('hid');nx.classList.remove('hid')};nx.onclick=()=>{i++;show()};
+const mcUI=(o,a,e,box,cb)=>{box.innerHTML=o.map((t,k)=>`<button class="op" data-k="${k}">${'abc'[k]}. ${t}</button>`).join('');
+box.querySelectorAll('.op').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,ok=k==a;box.querySelectorAll('.op').forEach(x=>x.disabled=true);b.classList.add(ok?'ok':'no');if(!ok)box.children[a].classList.add('ok');fb.innerHTML=(ok?'🎉 ':'💭 ')+(e||'');fin();cb(ok)})};
+if(it.t=='mc'){ck.classList.add('hid');sol.classList.add('hid');qa.innerHTML=`<div class="q">${it.q}</div><div id="mq"></div>`;mcUI(it.o,it.a,it.e,q('#mq'),ok=>g(ok))}
+if(it.t=='fill'){qa.innerHTML=`<div class="q">${it.q.split('§').map((p,k,a)=>p+(k<a.length-1?`<input class="gap" data-k="${k}" autocomplete="off" autocapitalize="off">`:'')).join('')}</div><div id="mq"></div>`;
+const ins=[...qa.querySelectorAll('.gap')];
+const st2=first=>{ins.forEach(x=>x.disabled=true);fb.innerHTML='✅ '+it.full;ck.classList.add('hid');sol.classList.add('hid');
+if(it.mc){if(first)g(true,.5);mcUI(it.mc.o,it.mc.a,it.mc.e,q('#mq'),ok=>g(ok,.5))}else{g(first);fin()}};
+ck.onclick=()=>{let all=true;ins.forEach(x=>{const ok=n(x.value)==n(it.f[x.dataset.k]);x.classList.toggle('ok',ok);x.classList.toggle('no',!ok);if(!ok)all=false});tries++;if(all)st2(tries==1);else react('bad')};
+sol.onclick=()=>{ins.forEach((x,k)=>x.value=it.f[k]);st2(false)}}
+if(it.t=='ord'){let built=[];const bank=[...it.o].sort(()=>Math.random()-.5);const full=cap(it.o.join(' '))+'?';
+const draw=()=>{qa.innerHTML=`<div class="built">${built.map((t,k)=>`<button class="tk on" data-b="${k}">${t}</button>`).join('')||'<span class="hint">Tap the words in order…</span>'}</div><div>${bank.filter(t=>!built.includes(t)).map(t=>`<button class="tk" data-w="${t}">${t}</button>`).join('')}</div>`;
+qa.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{built.splice(+b.dataset.b,1);draw()});qa.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{built.push(b.dataset.w);draw()})};draw();
+ck.onclick=()=>{tries++;if(built.join('|')==it.o.join('|')){fb.innerHTML='✅ '+full;g(tries==1);fin()}else{qa.querySelector('.built').style.animation='sk .3s';setTimeout(()=>{const b=qa.querySelector('.built');if(b)b.style.animation=''},400);react('bad')}};
+sol.onclick=()=>{built=[...it.o];draw();fb.innerHTML='💡 '+full;react('ok');fin()}}
+}show()}
+const S=[];const add=f=>S.push(f);const sp=h=>add(el=>el.innerHTML=h);
+/* 0 welcome */
+sp(`<h1 style="margin-top:8vh">WELCOME TO THE<br>SPORTS CHALLENGE! 🏆</h1><p style="font-size:3.2em;margin:.2em">⚽ 🏀 🎾 🏐 🏊 🏓 🚴 🏃 🥋</p><p class="ins">Unit: A Great Sports Day! · Student’s Book p. 32<br>Pick a team at the top. Use ▶ ◀ keys to move.</p>`);
+/* 1 warm-up */
+add(el=>{const Q=[['What sport do you play with a racket?','🎾','Tennis'],['What sport do you play with a ball and a basket?','🏀','Basketball'],['What sport involves running?','🏃','Running'],['What sport do you practise in a swimming pool?','🏊','Swimming'],['What sport do you do with a skateboard?','🛹','Skateboarding']];
+el.innerHTML=`<h2>Warm-up: Sports Challenge</h2><p class="ins">Answer out loud in teams. Then reveal.</p><div class="grid">${Q.map((x,i)=>`<button class="tile" data-i="${i}"><div>${i+1}. ${x[0]}</div><div class="em hid"></div></button>`).join('')}</div>`;
+el.querySelectorAll('.tile').forEach(t=>t.onclick=()=>{const x=Q[+t.dataset.i],e=t.querySelector('.em');e.classList.remove('hid');e.textContent=x[1]+' '+x[2];t.classList.add('ok');react('ok')})});
+/* 2 vocab match */
+add(el=>{const V=[['⚽','Football'],['🏀','Basketball'],['🎾','Tennis'],['🏐','Volleyball'],['🏊','Swimming'],['⛷️','Skiing'],['🎳','Bowling'],['🏓','Table tennis'],['🚴','Cycling'],['🏃','Running'],['🥋','Taekwondo']];
+const W=[...V].sort(()=>Math.random()-.5);let sel=null,d=0;
+el.innerHTML=`<h2>Match the picture and the word</h2><p class="ins">Tap a picture, then its word.</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))">${V.map((v,i)=>`<button class="tile" data-e="${i}"><span class="em">${v[0]}</span></button>`).join('')}</div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${W.map(v=>`<button class="tile" data-w="${v[1]}">${v[1]}</button>`).join('')}</div>`;
+el.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{el.querySelectorAll('[data-e]').forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel')});
+el.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{if(!sel)return;if(V[+sel.dataset.e][1]==b.dataset.w){sel.classList.remove('sel');sel.classList.add('ok');b.classList.add('ok');sel=null;pts(2);react('ok');if(++d==V.length)react('win')}else{b.style.animation='sk .3s';setTimeout(()=>b.style.animation='',400);react('bad')}})});
+/* 3-5 grammar */
+sp(`<h2>A. Subject questions</h2><p class="ins">Preguntamos por quién <b>hace</b> la acción.</p><div class="card"><div class="q">Dan is using the exercise machine.</div><div class="q"><mark class="s">Who</mark> is using the exercise machine? → <b>Dan.</b></div><span class="chip s">WHO + VERB + COMPLEMENT?</span><br><span class="warn">❌ En Present Simple NO usamos DO / DOES</span></div><div class="card">Harry trains Amelia. → <b>Who trains Amelia?</b><br>The goalkeeper protects the goal. → <b>Who protects the goal?</b></div>`);
+sp(`<h2>B. Object questions</h2><p class="ins">Preguntamos por quién o qué <b>recibe</b> la acción.</p><div class="card"><div class="q">Harry is training Amelia.</div><div class="q"><mark class="o2">Who</mark> <b>does</b> Harry <b>train</b>? → <b>Amelia.</b></div><span class="chip o2">WHO / WHAT / WHICH + DO / DOES + SUBJECT + VERB?</span><br><span class="warn">✅ Después de DOES, el verbo va en forma base</span></div><div class="card">They play football. → <b>What do they play?</b><br>Sally watches Ninja Warrior. → <b>What does Sally watch?</b></div>`);
+sp(`<h2>C. Subject vs Object</h2><table><tr><th style="background:var(--bl)">Subject question</th><th style="background:var(--or)">Object question</th></tr><tr><td>Who plays football?</td><td>What does Tom play?</td></tr><tr><td>Who watches TV?</td><td>What does Sally watch?</td></tr><tr><td>Who trains Amelia?</td><td>Who does Harry train?</td></tr></table><div class="card"><span class="chip s">WHO + VERB</span> quién hace algo (sin DO/DOES)<br><span class="chip o2">WHO/WHAT + DO/DOES + PERSON + VERB</span> quién o qué recibe la acción</div>`);
+/* 6 mini practice */
+add(el=>quiz(el,'Mini practice','Is it a Subject or an Object question?',[
+{t:'mc',q:'“Who plays football?”',o:['Subject','Object'],a:0,e:'WHO + verb, no DO/DOES → Subject.'},
+{t:'mc',q:'“What does Tom play?”',o:['Subject','Object'],a:1,e:'WHAT + DOES + Tom + play → Object.'},
+{t:'mc',q:'“Who does Harry train?”',o:['Subject','Object'],a:1,e:'Harry is the subject; we ask about the person he trains.'},
+{t:'mc',q:'“Who protects the goal?”',o:['Subject','Object'],a:0,e:'We ask who does the action: Subject.'},
+{t:'mc',q:'“Which team wins every year?”',o:['Subject','Object'],a:0,e:'Which team = the one who wins → no DO/DOES → Subject.'}]));
+/* 7 Ex1 */
+add(el=>quiz(el,'Exercise 1 · Present Simple','Write the words in the correct order to make questions.',[
+{t:'ord',o:['who','watches','Ninja Warrior','every week']},{t:'ord',o:['what','do','people','use','to monitor their exercise']},{t:'ord',o:['when','do','many teenagers','exercise']},{t:'ord',o:['who','participates','in skiing competitions','every winter']},{t:'ord',o:['where','do','you','usually','play','football']}]));
+/* 8 Ex1 match */
+add(el=>{const Q=['Who watches Ninja Warrior every week?','What do people use to monitor their exercise?','When do many teenagers exercise?','Who participates in skiing competitions every winter?','Where do you usually play football?'],K=['b','d','a','e','c'];
+el.innerHTML=`<h2>Exercise 1 · Match questions and answers</h2><p class="ins">a. At the weekend · b. Sally – it’s her favourite programme · c. At the sports centre · d. Smartwatches · e. Tom and Liz – they hope to win this year</p><div class="card" style="text-align:left">${Q.map((x,i)=>`<div class="q">${i+1}. ${x}<select data-i="${i}"><option>?</option>${'abcde'.split('').map(l=>`<option>${l}</option>`).join('')}</select></div>`).join('')}</div><div class="row"><button class="b" id="c">✔ Check</button><button class="b o" id="s">💡 Solution</button></div><div id="f" class="fb"></div>`;
+const S2=[...el.querySelectorAll('select')];
+$('#c').onclick=()=>{let ok=0;S2.forEach((s,i)=>{const r=s.value==K[i];s.style.borderColor=r?'var(--gr)':'var(--rd)';if(r)ok++});$('#f').textContent=ok+' / 5';if(ok==5){pts(10);react('win')}else react(ok>2?'ok':'bad')};
+$('#s').onclick=()=>{S2.forEach((s,i)=>s.value=K[i]);$('#f').textContent='💡 1b · 2d · 3a · 4e · 5c'}});
+/* 9 listening */
+add(el=>{el.innerHTML=`<h2>Exercise 2 · Listen and check your answers!</h2><div class="card"><div class="pic">🎧</div><p>Audio 16 · Student’s Book p. 32</p><p class="ins">Play the book’s audio, or load the audio file from your device:</p><input type="file" accept="audio/*" id="af"><br><audio id="au" controls class="hid" style="margin-top:10px"></audio></div><div class="row"><button class="b o" id="sv">💡 Show answers</button></div><div id="ans" class="card hid" style="text-align:left">1b · 2d · 3a · 4e · 5c</div>`;
+$('#af').onchange=e=>{const f=e.target.files[0];if(f){$('#au').src=URL.createObjectURL(f);$('#au').classList.remove('hid')}};$('#sv').onclick=()=>$('#ans').classList.remove('hid')});
+/* 10 Ex3 trivia */
+add(el=>quiz(el,'Exercise 3 · Sports trivia quiz!','Complete the question with the verb in Present Simple, then answer the quiz.',[
+{t:'fill',q:'What sport § people often § (call) “the beautiful game”?',f:['do','call'],full:'What sport do people often call “the beautiful game”?',mc:{o:['volleyball','football','tennis'],a:1,e:'Football is known as “the beautiful game”.'}},
+{t:'fill',q:'Who § (hold) the record for winning the most Olympic gold medals?',f:['holds'],full:'Who holds the record for winning the most Olympic gold medals?',mc:{o:['Michael Phelps','Michael Jordan','Rafael Nadal'],a:0,e:'Michael Phelps, the swimmer. Subject question: Who + holds.'}},
+{t:'fill',q:'What sport § (require) speed?',f:['requires'],full:'What sport requires speed?',mc:{o:['golf','bowling','basketball'],a:2,e:'Basketball needs fast movement. Subject question → requires.'}},
+{t:'fill',q:'What § you § (hit) in table tennis?',f:['do','hit'],full:'What do you hit in table tennis?',mc:{o:['a tennis ball','a football','a ping-pong ball'],a:2,e:'You hit a ping-pong ball. Object question → do + hit.'}},
+{t:'fill',q:'Who § (throw) the ball to the batter in baseball?',f:['throws'],full:'Who throws the ball to the batter in baseball?',mc:{o:['the catcher','the pitcher','the umpire'],a:1,e:'The pitcher throws the ball.'}}]));
+/* 11 PC explain */
+sp(`<h2>Present Continuous</h2><p class="ins">Acciones que ocurren <b>ahora</b>.</p><span class="chip s">AM / IS / ARE + VERB-ING</span><div class="grid"><div class="card"><div class="em">🏀</div>They are playing basketball.</div><div class="card"><div class="em">🧘</div>Alex and Molly are learning Tai Chi.</div><div class="card"><div class="em">🏃</div>The students are running.</div><div class="card"><div class="em">🤸</div>Staci and Debbie are jumping.</div></div>`);
+/* 12 PS vs PC */
+add(el=>quiz(el,'Present Simple or Present Continuous?','Choose the correct option.',[
+{t:'mc',q:'Tom usually plays football, but today he … basketball.',o:['plays','is playing','are playing'],a:1,e:'“Today” = now → is playing.'},
+{t:'mc',q:'Look! The students … in the race.',o:['run','runs','are running'],a:2,e:'“Look!” → happening now.'},
+{t:'mc',q:'Sally … tennis every Saturday.',o:['plays','is playing','play'],a:0,e:'“Every Saturday” = routine → Present Simple.'},
+{t:'mc',q:'They … Tai Chi at the moment.',o:['practise','practises','are practising'],a:2,e:'“At the moment” → are practising.'}]));
+/* 13 Ex4 */
+add(el=>quiz(el,'Exercise 4 · Present Continuous','Copy and complete the questions with the verbs in brackets.',[
+{t:'fill',q:'What special day § (happen) at Riverside School?',f:['is happening'],full:'What special day is happening at Riverside School?'},
+{t:'fill',q:'Who § (play) basketball?',f:['is playing'],full:'Who is playing basketball?'},
+{t:'fill',q:'What § Alex and Molly § (learn)?',f:['are','learning'],full:'What are Alex and Molly learning?'},
+{t:'fill',q:'Who § (run) in the 1K race?',f:['is running'],full:'Who is running in the 1K race?'},
+{t:'fill',q:'Who § Staci § (jump) with?',f:['is','jumping'],full:'Who is Staci jumping with?'}]));
+/* 14 Ex5 */
+add(el=>quiz(el,'Exercise 5 · Look at the pictures','Answer the question about the picture.',[
+{t:'mc',pic:'🏀🏀',q:'Linda and Keith · Who is playing basketball?',o:['Linda and Keith are playing basketball.','Staci and Debbie are playing basketball.','Linda and Keith play basketball.'],a:0,e:'Model: Linda and Keith are playing basketball.'},
+{t:'mc',pic:'🧘🧘',q:'Alex and Molly · What are they learning?',o:['They are learning Tai Chi.','They are playing football.','They learn Tai Chi.'],a:0,e:'Model: They are learning Tai Chi (a Tai Chi lesson).'},
+{t:'mc',pic:'🏃🏃🏃',q:'Year 9 students · Who is running in the 1K race?',o:['Year 9 students are running in the 1K race.','Year 9 students run in the 1K race.','Year 9 students is running.'],a:0,e:'Model: Year 9 students are running in the 1K race.'},
+{t:'mc',pic:'🤸🤸',q:'Staci and Debbie · Who is Staci jumping with?',o:['She is jumping with Debbie.','She jumps with Debbie.','She is jumping with Alex.'],a:0,e:'Model: She is jumping with Debbie.'}]));
+/* 15 pairs */
+sp(`<h2>Pair practice 🗣️</h2><p class="ins">Student A asks · Student B answers using the pictures.</p><div class="grid"><div class="card"><div class="em">🏀</div>Who is playing basketball?</div><div class="card"><div class="em">🧘</div>What are Alex and Molly learning?</div><div class="card"><div class="em">🏃</div>Who is running in the 1K race?</div><div class="card"><div class="em">🤸</div>Who is Staci jumping with?</div></div><p class="ins">Then swap roles! 🔄</p>`);
+/* 16 battle */
+add(el=>quiz(el,'⚔️ Grammar Battle','Teams: pick your team at the top. Use the ⏱ timer!',[
+{t:'mc',q:'Sally plays tennis. Ask about the subject:',o:['Who plays tennis?','Who does play tennis?','Who play tennis?'],a:0,e:'Subject question: Who + verb (-s).'},
+{t:'mc',q:'Tom plays football. Ask about the object:',o:['What does Tom plays?','What does Tom play?','What Tom plays?'],a:1,e:'After DOES → base form.'},
+{t:'mc',q:'Find the correct question:',o:['What do Harry train?','What does Harry trains?','Who does Harry train?'],a:2,e:'DOES + Harry + train.'},
+{t:'mc',q:'Look! The girls … .',o:['jump','jumps','are jumping'],a:2,e:'“Look!” → Present Continuous.'},
+{t:'mc',q:'My brother … cycling every Sunday.',o:['is going','goes','go'],a:1,e:'Every Sunday → Present Simple, he goes.'},
+{t:'mc',q:'Answer: “At the sports centre.” Which question?',o:['Who plays volleyball?','When do you play volleyball?','Where do you play volleyball?'],a:2,e:'At the sports centre = place → Where.'},
+{t:'mc',q:'Harry trains Amelia. Who … Amelia?',o:['trains','does train','train'],a:0,e:'Subject question: no DO/DOES.'},
+{t:'mc',q:'Spelling: swim → …',o:['swiming','swimming','swimmeing'],a:1,e:'Double the m: swimming.'},
+{t:'mc',q:'Which question has a mistake?',o:['What are they playing?','Who does win the race?','Where do you swim?'],a:1,e:'Subject question: Who wins the race?'},
+{t:'mc',q:'Right now, the team … in the final.',o:['plays','is playing','are playing'],a:1,e:'“The team” = singular + now → is playing.'}]));
+/* 17 final */
+add(el=>{const r=[...T].sort((a,b)=>b.s-a.s);el.innerHTML=`<h1 style="margin-top:4vh">🎉 Winner: ${r[0].s?r[0].n:'—'} team! 🏆</h1><div class="card">${r.map((t,i)=>`<div class="q" style="color:${t.c}">${['🥇','🥈','🥉','4️⃣'][i]} ${t.n} — ${t.s} points</div>`).join('')}</div>`;react('win')});
+/* nav */
+let cur=0;
+const G=['linear-gradient(135deg,#d9e8ff,#ffe3c8 55%,#fff3b8)','linear-gradient(135deg,#d6f5e6,#d9e8ff 60%,#fff3b8)','linear-gradient(135deg,#ffe3c8,#ffd9e6 55%,#e4dcff)','linear-gradient(135deg,#e4dcff,#d9e8ff 55%,#d6f5e6)','linear-gradient(135deg,#fff3b8,#d6f5e6 55%,#cfeaff)','linear-gradient(135deg,#ffd9e6,#ffe3c8 55%,#fff3b8)'];
+function go(k){cur=Math.max(0,Math.min(S.length-1,k));st.scrollTop=0;document.body.style.setProperty('--g',G[cur%G.length]);S[cur](st);$('#prog i').style.width=((cur+1)/S.length*100)+'%';location.hash=cur?'s'+(cur+1):''}
+$('#nx').onclick=()=>go(cur+1);$('#pv').onclick=()=>go(cur-1);$('#rs').onclick=()=>go(cur);
+$('#fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+document.addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName))return;if(e.key=='ArrowRight')go(cur+1);if(e.key=='ArrowLeft')go(cur-1)});
+drawT();const h=parseInt((location.hash.match(/s(\d+)/)||[])[1]||1)-1;go(h);
+</script></body></html>
